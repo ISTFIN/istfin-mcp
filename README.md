@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">istfin MCP: Borsa Istanbul (BIST) data for AI assistants</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-istfin-istfin-mcp-7cfe6149/badge.svg)](https://www.tensorblock.co/mcp/servers/github-istfin-istfin-mcp-7cfe6149)
+
 
 <p align="center">
   Licensed BIST market data in Claude, ChatGPT, Cursor, VS Code and any MCP client.<br>
